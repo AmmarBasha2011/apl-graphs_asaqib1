@@ -1,20 +1,20 @@
 {
-  "name": "graphs_asaqib1",
-  "package": "graphs_asaqib1",
-  "version": "1.0.0",
-  "title": "مكتبة graphs_asaqib1 للغة APL",
-  "description": "مكتبة graphs_asaqib1 للغة APL. كلمات عربية للغة APL تلف حزمة graphs_asaqib1.",
-  "entry": "graphs_asaqib1_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "graphs_asaqib1"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "graphs_asaqib1"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-graphs_asaqib1"
+ "name": "graphs_asaqib1",
+ "package": "graphs_asaqib1",
+ "version": "1.0.0",
+ "title": "مكتبة graphs_asaqib1 للغة APL",
+ "description": "تمارين على الرسوم البيانية في بايثون بأسماء عربية: البحث بالعرض وأقصر المسارات.",
+ "entry": "graphs_asaqib1_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "graphs_asaqib1"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "graphs_asaqib1"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-graphs_asaqib1"
 }
